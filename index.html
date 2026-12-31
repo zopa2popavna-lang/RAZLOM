@@ -93,10 +93,10 @@ button:disabled{opacity:.45;cursor:default;background:#fff;color:var(--ink)}
 </div>
 <div id="pan" class="panel" hidden></div><div id="tip" class="panel" hidden></div><div id="narr" hidden><p></p><small></small></div><div id="flash"></div><div id="clsname"></div><div id="evopick" hidden></div><button id="cineskip">Pular cerimônia</button><p id="cinehint" hidden></p><div id="ask" hidden></div>
 <div id="menu"><div id="box">
- <h1>Véspera</h1>
- <p id="intro">Dez mil pessoas entraram neste mundo e nenhuma conseguiu sair. A única saída fica no alto da torre. Sete andares já foram encontrados. Ninguém passou de todos eles.</p>
- <div id="btns"><button id="go">Carregando mundo</button><button id="new" hidden>Novo jogo</button><button id="hard">Novo jogo hardcore: morreu, perdeu o save</button><button id="net">Jogar online</button><p id="nst" role="status" hidden></p><div id="onl" hidden></div><button id="mebtn">Personagem</button><button id="dif">Dificuldade: difícil</button><button id="mus">Música: alta</button><button id="qual">Gráficos: alto</button></div>
- <dl><dt>WASD, Shift</dt><dd>andar, correr</dd><dt>Mouse, clique</dt><dd>câmera, combo de 3 golpes</dd><dt>Botão direito</dt><dd>parry na hora do golpe</dd><dt>Espaço, F</dt><dd>esquivar, pular</dd><dt>1 a 4</dt><dd>habilidades de espada</dd><dt>Tab</dt><dd>travar mira</dd><dt>Q, E, M</dt><dd>cura, interagir, som</dd><dt>I, C, J, T</dt><dd>mochila, ficha, diário, ir até o amigo</dd><dt>Setas, Esc</dt><dd>câmera sem mouse, pausar e voltar</dd></dl><p id="thelp">Lado esquerdo: arraste para andar, até o fim para correr. Lado direito: arraste para girar a câmera. Toque no mapa para ver a missão. De lado fica melhor.</p>
+ <h1>РАЗЛОМ</h1>
+ <p id="intro">Мир раскололся на семь осколков. Пути между ними исчезают, а древние врата пробуждаются лишь рядом с двумя героями. Найдите источник Разлома, восстановите связь между землями и доберитесь до вершины Башни.</p>
+ <div id="btns"><button id="go">Загрузка мира</button><button id="new" hidden>Новая игра</button><button id="hard">Испытание: одна попытка</button><button id="net">Совместная игра</button><p id="nst" role="status" hidden></p><div id="onl" hidden></div><button id="mebtn">Персонаж</button><button id="dif">Сложность: высокая</button><button id="mus">Музыка: включена</button><button id="qual">Графика: высокая</button></div>
+ <dl><dt>WASD, Shift</dt><dd>движение и бег</dd><dt>Mouse, clique</dt><dd>камера и серия из трёх ударов</dd><dt>Botão direito</dt><dd>точная защита в момент атаки</dd><dt>Espaço, F</dt><dd>уклонение и прыжок</dd><dt>1 a 4</dt><dd>умения героя</dd><dt>Tab</dt><dd>зафиксировать цель</dd><dt>Q, E, M</dt><dd>лечение, взаимодействие, звук</dd><dt>I, C, J, T</dt><dd>инвентарь, персонаж, журнал, перейти к напарнику</dd><dt>Setas, Esc</dt><dd>управление камерой без мыши, пауза</dd></dl><p id="thelp">Левая сторона экрана: ведите палец, чтобы двигаться, отведите до края для бега. Правая сторона: вращайте камеру. Нажмите на карту, чтобы открыть цель задания. В горизонтальном положении играть удобнее.</p>
 </div></div>
 <div id="me" class="panel" hidden><canvas id="doll2" width="420" height="640" aria-label="Seu personagem"></canvas><div id="mebox"></div></div>
 <script>window.PEER_SRC='lib/peerjs.min.js'</script><script src="lib/three.min.js"></script>
@@ -126,7 +126,7 @@ button:hover,button:focus-visible{background:#9e2e49!important;border-color:#e66
 </style>
 <script id="razlom-ru">
 (()=>{
- const dict={
+ const dict={\n "Véspera":"РАЗЛОМ","Jogar online":"Совместная игра","Novo jogo":"Новая игра","hardcore":"испытание","Personagem":"Персонаж","Dificuldade":"Сложность","Música":"Музыка","Gráficos":"Графика","Carregando mundo":"Загрузка мира","Diário":"Журнал","Mochila":"Инвентарь","Amigo":"Напарник",
  "Jogar":"Начать игру","Continuar":"Продолжить","Novo jogo":"Новая игра","Configurações":"Настройки","Créditos":"Авторы","Sair":"Выход",
  "Criar sala":"Создать комнату","Entrar na sala":"Войти в комнату","Entrar":"Войти","Voltar":"Назад","Fechar":"Закрыть","Salvar":"Сохранить",
  "Personagem":"Персонаж","Inventário":"Инвентарь","Equipamento":"Снаряжение","Missões":"Задания","Habilidades":"Умения","Atributos":"Характеристики",
