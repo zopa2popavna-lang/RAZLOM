@@ -1,0 +1,1 @@
+{"name":"razlom-winter-race-server","version":"1.0.0","private":true,"description":"WebSocket server for RAZLOM Winter Race","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"ws":"^8.18.0"}}
